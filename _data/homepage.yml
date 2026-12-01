@@ -18,7 +18,7 @@ ui:
     statement: Exploring how machines see, hear, and understand.
     biography: <p>I am an undergraduate in Internet of Things Engineering at <a href="https://www.bupt.edu.cn/">Beijing
       University of Posts and Telecommunications</a>. I am currently a research intern at the <a href="https://meweb.hku.hk/zljiang/">MIRoC
-      Lab</a>, The University of Hong Kong.</p><p>My work spans multimodal learning, computer vision, and generative
+      Lab</a> at the University of Hong Kong, where I will begin my MPhil in fall 2027.</p><p>My work spans multimodal learning, computer vision, and generative
       models — from robust depth estimation and image restoration to speech understanding and security.</p>
     email: Say hello
     scholar: Google Scholar
@@ -43,8 +43,6 @@ ui:
     detail_view: Detail view
     result_label: publications shown
     ongoing: In progress
-    review_note: Two first-author papers on semantic segmentation and geometric foundation models are under double-blind
-      review at AAAI (CCF-A). Details are withheld during review.
     experience_aside: Research, industry & education
     skills: Tools of the trade
     honors_aside: Competitions & recognition
@@ -54,7 +52,7 @@ ui:
     contact_title: Good research starts with a conversation.
     contact_description: Open to research collaborations and new opportunities.
     updated: Last updated
-    update_date: October 2026
+    update_date: December 2026
     back_top: Back to top
   zh:
     name: 张孟珂
@@ -71,7 +69,7 @@ ui:
     eyebrow: 本科生 · 北京邮电大学
     statement: 探索机器如何看见、聆听与理解世界。
     biography: <p>我是<a href="https://www.bupt.edu.cn/">北京邮电大学</a>物联网工程专业本科生，目前在香港大学 <a href="https://meweb.hku.hk/zljiang/">Medical
-      Intelligence and Robotic Cognition (MIRoC) Lab</a> 担任科研实习生。</p><p>我的研究围绕多模态学习、计算机视觉与生成模型展开，涵盖鲁棒深度估计、图像复原、语音理解与安全等方向。</p>
+      Intelligence and Robotic Cognition (MIRoC) Lab</a> 担任科研实习生。我将于 2027 年秋季在该实验室攻读哲学硕士（MPhil）学位。</p><p>我的研究围绕多模态学习、计算机视觉与生成模型展开，涵盖鲁棒深度估计、图像复原、语音理解与安全等方向。</p>
     email: 联系我
     scholar: 谷歌学术
     cv: 个人简历
@@ -95,7 +93,6 @@ ui:
     detail_view: 详细视图
     result_label: 篇论文
     ongoing: 进行中
-    review_note: 两篇关于语义分割与几何基础模型的一作论文正在 AAAI（CCF-A）双盲评审中，相关细节在评审期间暂不公开。
     experience_aside: 科研、实习与教育
     skills: 技能与工具
     honors_aside: 竞赛与奖励
@@ -105,9 +102,12 @@ ui:
     contact_title: 让一次交流，成为研究的起点。
     contact_description: 欢迎联系我，探讨科研合作与新的机会。
     updated: 最近更新
-    update_date: 2026 年 10 月
+    update_date: 2026 年 12 月
     back_top: 回到顶部
 news:
+- date: '2026.12'
+  en: Our paper <a href="#pi3x-modiff">Pi3X-MoDiff</a> on sensorless freehand 3-D ultrasound reconstruction has been accepted to <strong>AAAI 2027</strong>.
+  zh: 我们关于无传感器自由手三维超声重建的论文 <a href="#pi3x-modiff">Pi3X-MoDiff</a> 已被 <strong>AAAI 2027</strong> 录用。
 - date: '2026.10'
   en: <strong>OpenDepth</strong> and <strong>ACR-Net</strong> are now on arXiv. <a href="https://arxiv.org/abs/2610.17610"
     target="_blank" rel="noopener noreferrer">OpenDepth ↗</a> · <a href="https://arxiv.org/abs/2610.20114" target="_blank"
@@ -119,8 +119,8 @@ news:
   en: <b>OpenDepth</b> accepted to <b>ACM MM 2026</b> (CCF-A)!
   zh: <b>OpenDepth</b> 被 <b>ACM MM 2026</b>（CCF-A）录用！
 - date: '2026.07'
-  en: Two first-author papers submitted to <b>AAAI</b> (CCF-A), currently under double-blind review.
-  zh: 两篇一作论文投稿至 <b>AAAI</b>（CCF-A），目前处于双盲评审中。
+  en: Submitted two first-author papers to <b>AAAI</b> (CCF-A), on semantic segmentation and geometric foundation models.
+  zh: 向 <b>AAAI</b>（CCF-A）投稿两篇一作论文，分别研究语义分割与几何基础模型。
 - date: '2026.06'
   en: Joined the <a href="https://meweb.hku.hk/zljiang/">MIRoC Lab</a> at HKU as a research intern, working on 3D
     reconstruction from ultrasound images.
@@ -141,6 +141,22 @@ news:
   en: Our unified image deraining paper (<b>DualMoE</b>) accepted to <b>ICASSP 2026</b>.
   zh: 统一图像去雨论文（<b>DualMoE</b>）被 <b>ICASSP 2026</b> 录用。
 publications:
+- id: pi3x-modiff
+  category: vision
+  category_label:
+    en: 3-D ultrasound reconstruction
+    zh: 三维超声重建
+  venue: AAAI 2027 · CCF-A
+  title: 'Pi3X-MoDiff: Expert-Routed Geometric Learning from Appearance-Diverse Patches for Sensorless Freehand 3-D Ultrasound Reconstruction'
+  authors: <strong>Mengke Zhang</strong>, Yameng Zhang, Tianyi Yang, Zhongliang Jiang
+  image: /images/pub_pi3x_modiff.png
+  alt:
+    en: Schematic of B-mode ultrasound frames and their estimated positions in 3D
+    zh: B 型超声切面及其在三维空间中估计位置的示意图
+  summary:
+    en: Pi3X-MoDiff estimates the probe trajectory from freehand ultrasound images without an external tracker.
+      It combines spatial and temporal cues from multiple experts, then uses residual diffusion to refine uncertain pose estimates.
+    zh: Pi3X-MoDiff 直接从自由手超声图像估计探头轨迹，无需外部跟踪设备。模型融合多个专家提取的空间与时间线索，再通过残差扩散修正不确定的位姿估计。
 - id: opendepth
   category: vision
   category_label:
@@ -242,6 +258,19 @@ experience:
     en: The University of Hong Kong (HKU)
     zh: 香港大学（HKU）
   date:
+    en: Fall 2027
+    zh: 2027 年秋季
+  role:
+    en: Incoming Master of Philosophy (MPhil) student
+    zh: 哲学硕士（MPhil），即将入学
+  description:
+    en: <a href="https://meweb.hku.hk/zljiang/">Medical Intelligence and Robotic Cognition (MIRoC) Lab</a>
+    zh: <a href="https://meweb.hku.hk/zljiang/">Medical Intelligence and Robotic Cognition (MIRoC) 实验室</a>
+- logo: /images/hku.png
+  name:
+    en: The University of Hong Kong (HKU)
+    zh: 香港大学（HKU）
+  date:
     en: 2026.06 — Present
     zh: 2026.06 — 至今
   role:
@@ -331,8 +360,8 @@ experience:
     en: 2023.09 — Present
     zh: 2023.09 — 至今
   role:
-    en: B.E. in Internet of Things Engineering · GPA 3.62/4.0 (89.5/100)
-    zh: 物联网工程 本科 · GPA 3.62/4.0（89.5/100）
+    en: B.E. in Internet of Things Engineering · Average 90/100 · GPA 3.62/4.0
+    zh: 物联网工程本科 · 均分 90/100 · GPA 3.62/4.0
   description:
     en: 'Research interests: multimodal learning, computer vision, and generative models.'
     zh: 研究兴趣：多模态学习、计算机视觉与生成模型。

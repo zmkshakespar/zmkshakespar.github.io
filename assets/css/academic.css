@@ -457,7 +457,7 @@ strong {
   min-height:163px;
   transition:border-color .2s,transform .2s;
 }
-.publication-image:hover {
+a.publication-image:hover {
   border-color:#87a9d0;
   transform:translateY(-2px);
 }

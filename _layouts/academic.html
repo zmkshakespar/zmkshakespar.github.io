@@ -75,18 +75,23 @@
       <div class="publication-list" id="publication-list">
         {% for paper in site.data.homepage.publications %}
         <article class="publication" data-category="{{ paper.category }}" id="{{ paper.id }}">
-          <a class="publication-image" href="{{ paper.primary_url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ paper.title | escape }}"><img src="{{ paper.image | relative_url }}" alt="{{ paper.alt[lang] | escape }}" width="640" height="380" loading="lazy"></a>
+          {% capture paper_image %}<img src="{{ paper.image | relative_url }}" alt="{{ paper.alt[lang] | escape }}" width="640" height="380" loading="lazy">{% endcapture %}
+          {% if paper.primary_url %}
+          <a class="publication-image" href="{{ paper.primary_url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ paper.title | escape }}">{{ paper_image }}</a>
+          {% else %}
+          <div class="publication-image">{{ paper_image }}</div>
+          {% endif %}
           <div class="publication-body">
             <div class="paper-meta"><span class="venue">{{ paper.venue }}</span><span class="paper-category">{{ paper.category_label[lang] }}</span></div>
-            <h3><a href="{{ paper.primary_url }}" target="_blank" rel="noopener noreferrer">{{ paper.title }}</a></h3>
+            <h3>{% if paper.primary_url %}<a href="{{ paper.primary_url }}" target="_blank" rel="noopener noreferrer">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif %}</h3>
             <p class="authors">{{ paper.authors }}</p>
             <p class="paper-description">{{ paper.summary[lang] }}</p>
-            <div class="paper-links">{% for link in paper.links %}<a href="{{ link.url }}" target="_blank" rel="noopener noreferrer"{% if link.note %} title="{{ link.note[lang] | escape }}"{% endif %}>{{ link.label }} <span aria-hidden="true">↗</span></a>{% endfor %}</div>
+            {% if paper.links %}<div class="paper-links">{% for link in paper.links %}<a href="{{ link.url }}" target="_blank" rel="noopener noreferrer"{% if link.note %} title="{{ link.note[lang] | escape }}"{% endif %}>{{ link.label }} <span aria-hidden="true">↗</span></a>{% endfor %}</div>{% endif %}
           </div>
         </article>
         {% endfor %}
       </div>
-      <div class="review-note"><span class="small-label">{{ ui.ongoing }}</span><p>{{ ui.review_note }}</p></div>
+      {% if ui.review_note %}<div class="review-note"><span class="small-label">{{ ui.ongoing }}</span><p>{{ ui.review_note }}</p></div>{% endif %}
     </section>
 
     <section id="experience" class="experience-section" aria-labelledby="experience-title">
@@ -111,6 +116,6 @@
 
     <section class="contact-section" aria-labelledby="contact-title"><div><p class="eyebrow">{{ ui.contact_eyebrow }}</p><h2 id="contact-title">{{ ui.contact_title }}</h2><p>{{ ui.contact_description }}</p></div><a href="mailto:{{ site.author.email }}">{{ site.author.email }} <span aria-hidden="true">↗</span></a></section>
   </main>
-  <footer class="site-footer"><span>© {{ site.time | date: '%Y' }} Mengke Zhang</span><span>{{ ui.updated }} <time datetime="2026-10-18">{{ ui.update_date }}</time></span><a href="#about">{{ ui.back_top }} <span aria-hidden="true">↑</span></a></footer>
+  <footer class="site-footer"><span>© {{ site.time | date: '%Y' }} Mengke Zhang</span><span>{{ ui.updated }} <time datetime="2026-12">{{ ui.update_date }}</time></span><a href="#about">{{ ui.back_top }} <span aria-hidden="true">↑</span></a></footer>
 </body>
 </html>
