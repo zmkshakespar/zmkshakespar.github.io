@@ -2,7 +2,7 @@ locale                   : "en-US"
 title                    : "Mengke Zhang"
 title_separator          : "-"
 name                     : "Mengke Zhang"
-description              : &description "Personal academic homepage of Mengke Zhang, undergraduate researcher at BUPT working on multimodal learning, computer vision, and generative models."
+description              : &description "Mengke Zhang is an undergraduate at BUPT interested in 3D vision and embodied intelligence."
 url                      : "https://zmkshakespar.github.io"
 baseurl                  : ""
 repository               : "zmkshakespar/zmkshakespar.github.io"
@@ -11,7 +11,7 @@ author:
   avatar           : "profile.png"
   name             : "Mengke Zhang"
   pronouns         :
-  bio              : "Undergraduate researcher interested in multimodal learning, computer vision, and generative models."
+  bio              : "Undergraduate researcher interested in 3D vision and embodied intelligence."
   location         : "Beijing, China"
   employer         : "Beijing Univ. of Posts and Telecommunications"
   uri              :

@@ -4,12 +4,17 @@ ui:
     name: Mengke Zhang
     other_name: 张孟珂
     page_title: Academic Homepage
-    description: Mengke Zhang studies 3D ultrasound reconstruction, monocular depth estimation, and speech processing.
-    biography: <p>I study Internet of Things Engineering at <a href="https://www.bupt.edu.cn/">Beijing University
-      of Posts and Telecommunications</a>. I am a research intern at the <a href="https://meweb.hku.hk/zljiang/">MIRoC
-      Lab</a> at the University of Hong Kong, where I will begin my MPhil in fall 2027.</p><p>My research focuses
-      on reconstructing 3D anatomy from freehand ultrasound and estimating depth from a single image. I also work
-      on speech emotion recognition and audio watermarking.</p>
+    description: Mengke Zhang is interested in 3D vision and embodied intelligence, especially coding agents for embodied tasks in 3D environments and 3D perception for embodied agents.
+    biography: >-
+      <p>I am a final-year undergraduate studying Internet of Things Engineering at the International School of
+      <a href="https://www.bupt.edu.cn/">Beijing University of Posts and Telecommunications</a>.
+      My research with <a href="https://scholar.google.com/citations?user=y5kFLCwAAAAJ">Prof. Anlong Ming</a> focuses on monocular depth estimation.
+      At the University of Hong Kong, I work with <a href="https://scholar.google.com/citations?user=X41OzcYAAAAJ">Prof. Zhongliang Jiang</a>
+      on 3D ultrasound reconstruction in the <a href="https://meweb.hku.hk/zljiang/">MIRoC Lab</a>. I will begin my MPhil there in fall 2027.
+      I have also interned at Xiaomi and China Unicom.</p>
+      <p>My research interests lie in <strong>3D vision and embodied intelligence</strong>. I am interested in how
+      <strong>coding agents</strong> can turn instructions into programs that guide an embodied agent through a task in a 3D environment,
+      and how <strong>3D perception</strong> helps the agent understand the shapes and relative positions of objects around it.</p>
     skip: Skip to content
     email: Email
     scholar: Google Scholar
@@ -27,9 +32,10 @@ ui:
     name: 张孟珂
     other_name: Mengke Zhang
     page_title: 学术主页
-    description: 张孟珂的学术主页，研究三维超声重建、单目深度估计与语音处理。
-    biography: <p>我在<a href="https://www.bupt.edu.cn/">北京邮电大学</a>就读物联网工程专业，目前在香港大学 <a href="https://meweb.hku.hk/zljiang/">MIRoC
-      实验室</a>做科研实习，将于 2027 年秋季在该实验室攻读 MPhil。</p><p>我主要研究如何从手持超声图像重建三维解剖结构，以及如何从单张照片估计场景深度。我也参与语音情感识别与音频水印研究。</p>
+    description: 张孟珂的学术主页。研究兴趣为三维视觉与具身智能，关注面向三维环境中具身任务的编程智能体，以及具身智能体的三维感知。
+    biography: >-
+      <p>我是<a href="https://www.bupt.edu.cn/">北京邮电大学</a>国际学院物联网工程专业的大四学生，跟随<a href="https://scholar.google.com/citations?user=y5kFLCwAAAAJ">明安龙教授</a>研究单目深度估计。我也在香港大学 <a href="https://meweb.hku.hk/zljiang/">MIRoC 实验室</a>跟随<a href="https://scholar.google.com/citations?user=X41OzcYAAAAJ">蒋中亮教授</a>研究三维超声重建，将于 2027 年秋季在该实验室攻读哲学硕士（MPhil）学位。我曾在小米和中国联通实习。</p>
+      <p>我关注<strong>三维视觉与具身智能</strong>。我想研究<strong>编程智能体</strong>如何把指令转化为程序，引导具身智能体在三维环境中完成任务，也关注具身智能体如何通过<strong>三维感知</strong>理解周围物体的形状和相对位置。</p>
     skip: 跳至正文
     email: 邮箱
     scholar: 谷歌学术
