@@ -18,7 +18,7 @@ a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
 .skip-link { position: absolute; left: 8px; top: -5em; background: #fff; padding: 6px; }
 .skip-link:focus { top: 8px; }
 main { max-width: 864px; margin: 0 auto; padding: 44px 32px 26px; }
-.intro { display: grid; grid-template-columns: minmax(0, 1fr) 210px; align-items: center; gap: 36px; }
+.intro { display: grid; grid-template-columns: minmax(0, 1fr) clamp(188px, 30vw, 260px); align-items: center; gap: clamp(20px, 3.8vw, 32px); }
 h1 { margin: 0 0 14px; text-align: center; font-size: 2.15rem; font-weight: 550; line-height: 1.2; }
 .other-name { display: inline-block; color: var(--muted); font-size: .63em; font-weight: 400; }
 .portrait { display: block; width: 100%; height: auto; aspect-ratio: 1; border-radius: 50%; object-fit: cover; }
@@ -56,7 +56,7 @@ footer { display: flex; justify-content: space-between; border-top: 1px solid va
 @media (max-width: 620px) {
   main { padding: 24px 20px; }
   .intro { display: flex; flex-direction: column-reverse; gap: 16px; }
-  .portrait { width: 148px; }
+  .portrait { width: min(188px, 100%); }
   h1 { font-size: 1.85rem; }
   section { margin-top: 26px; }
   .paper { grid-template-columns: minmax(75px, 26%) minmax(0, 1fr); align-items: start; gap: 12px; padding: 13px 8px; margin-inline: -8px; }
