@@ -152,7 +152,8 @@ publications:
   - label: PDF
     url: /files/DualMoE_Unified-Image-Deraining_ICASSP2026.pdf
 education:
-- logo: /images/hku.png
+# Square shield from https://www.hku.hk/etc.clientlibs/hkucms/clientlibs/clientlib-site/resources/icon-192x192.png
+- logo: /images/hku-shield.png
   name:
     en: The University of Hong Kong (HKU)
     zh: 香港大学（HKU）
@@ -173,7 +174,7 @@ education:
     en: 2023.09 — Present
     zh: 2023.09 — 至今
 research:
-- logo: /images/hku.png
+- logo: /images/hku-shield.png
   name:
     en: MIRoC Lab, University of Hong Kong
     zh: 香港大学 MIRoC 实验室
