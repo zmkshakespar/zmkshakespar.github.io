@@ -1,42 +1,29 @@
 # Mengke Zhang · Academic Homepage
 
-Personal academic website at <https://zmkshakespar.github.io/>, with English and Chinese pages. The homepage uses a lightweight editorial layout: a cool blue-gray palette, readable typography, serif headings, publication figures, and responsive navigation. It runs on the existing GitHub Pages / Jekyll setup without a frontend build step or external font dependencies.
+[English homepage](https://zmkshakespar.github.io/) · [中文主页](https://zmkshakespar.github.io/zh/)
+
+The English and Chinese pages share a compact academic profile with news, selected publications, education, research experience, and honors. The layout takes inspiration from [Tianyi Yang’s homepage](https://young-tianyi.github.io/).
 
 ## Updating content
 
-- `_data/homepage.yml` contains both languages, news, publications, research and education experience, skills, competitions, and honors. Update matching `en` and `zh` fields together.
-- `_config.yml` supplies the contact email, Google Scholar profile URL, and GitHub username.
-- `_pages/about.md` and `_pages/about_zh.md` select the shared layout and define `/` and `/zh/`. The existing `/about/` and `/about.html` redirects are retained.
-- `_layouts/academic.html` contains the homepage structure and navigation.
-- `assets/css/academic.css` controls typography, colors, responsive layouts, and print styles.
-- `assets/js/academic.js` handles publication filters, compact list mode, and navigation highlighting. All publication content remains readable without JavaScript.
-- `images/` and `files/` retain profile photos, publication figures, organization logos, certificates, papers, and the CV.
-
-Each publication has a stable `id`, `category` (`vision` or `audio`), venue, authors, bilingual summary, figure, and resource links. Use complete HTTPS URLs for external resources and root-relative paths for local PDFs. Keep repository release notes accurate when linking implementations that are pending release.
-
-The footer update date is in `_data/homepage.yml` (`ui.en.update_date` and `ui.zh.update_date`); its machine-readable date is in `_layouts/academic.html`.
+- Edit both languages in `_data/homepage.yml`. Each publication has a stable anchor ID, title, authors, venue, figure, alt text, and short summary. Add public resource links as they become available.
+- Keep the email address, Google Scholar URL, and GitHub username in `_config.yml`.
+- Place publication figures in `images/` and downloadable documents in `files/`. Clicking a publication thumbnail opens the figure at full size.
+- The pages in `_pages/about.md` and `_pages/about_zh.md` use `_layouts/academic.html` and `assets/css/academic.css`.
 
 ## Local development
-
-Install Ruby and Bundler, then run:
 
 ```sh
 bundle install
 bundle exec jekyll serve
 ```
 
-Open <http://127.0.0.1:4000/> and <http://127.0.0.1:4000/zh/>. To generate the production site:
-
-```sh
-bundle exec jekyll build
-```
-
-The new homepage stylesheet and script are used directly; no npm build is required. Older AcademicPages layouts and their assets remain available for other pages.
+Preview the [English](http://127.0.0.1:4000/) and [Chinese](http://127.0.0.1:4000/zh/) pages. Run `bundle exec jekyll build` for a production build.
 
 ## Deployment
 
-GitHub Pages builds from the root of the `main` branch. Push content changes to that branch and check the Pages build/deployment result before assuming the live website has updated. The separate OpenDepth project site remains at <https://zmkshakespar.github.io/OpenDepth/>.
+GitHub Pages builds from the root of the `main` branch. The [OpenDepth project site](https://zmkshakespar.github.io/OpenDepth/) deploys separately.
 
 ## License and attribution
 
-MIT License; see `LICENSE`. The repository retains its original AcademicPages/Jekyll theme components. The earlier WowPage template originated from [selen-suyue.github.io](https://selen-suyue.github.io/), based on [AcademicPages](https://github.com/academicpages/academicpages.github.io).
+See [LICENSE](LICENSE) for the MIT license. The repository retains theme components from [WowPage](https://selen-suyue.github.io/) and [AcademicPages](https://github.com/academicpages/academicpages.github.io).
