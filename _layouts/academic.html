@@ -2,6 +2,7 @@
 {% assign lang = page.lang | default: 'en' %}
 {% assign data = site.data.homepage %}
 {% assign ui = data.ui[lang] %}
+{% assign portrait = site.author.avatar | prepend: '/images/' %}
 <html lang="{% if lang == 'zh' %}zh-CN{% else %}en{% endif %}">
 <head>
   <meta charset="utf-8">
@@ -15,7 +16,7 @@
   <meta property="og:title" content="{{ ui.name }} · {{ ui.page_title }}">
   <meta property="og:description" content="{{ ui.description | escape }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
-  <meta property="og:image" content="{{ '/images/profile.png' | absolute_url }}">
+  <meta property="og:image" content="{{ portrait | absolute_url }}">
   <link rel="icon" href="{{ '/images/favicon.ico' | relative_url }}?v=mz-blue-2" sizes="16x16 32x32 48x48 64x64">
   <link rel="icon" href="{{ '/images/favicon.svg' | relative_url }}?v=mz-blue-2" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" href="{{ '/images/apple-touch-icon.png' | relative_url }}">
@@ -41,7 +42,7 @@
           {% endif %}
         </nav>
       </div>
-      <img class="portrait" src="{{ '/images/profile.png' | relative_url }}" alt="{{ ui.name | escape }}" width="210" height="210" fetchpriority="high">
+      <img class="portrait" src="{{ portrait | relative_url }}" alt="{{ ui.name | escape }}" width="210" height="210" fetchpriority="high">
     </header>
 
     <section id="news">
