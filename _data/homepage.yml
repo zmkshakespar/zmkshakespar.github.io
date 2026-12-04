@@ -18,7 +18,9 @@ ui:
     publications: Selected Publications
     equal: '* Equal contribution'
     education: Education
-    experience: Research & Internships
+    research: Research Internships
+    internships: Industry Internships
+    advisor: Advisor
     honors: Selected Honors
     back_top: Back to top
   zh:
@@ -36,21 +38,30 @@ ui:
     publications: 代表性论文
     equal: '* 共同一作'
     education: 教育背景
-    experience: 科研与实习
+    research: 学术实习
+    internships: 企业实习
+    advisor: 导师
     honors: 精选荣誉
     back_top: 返回顶部
 news:
+# UltraGeo was announced on the homepage on Dec 1 in China. AAAI lists Nov 30 (AoE).
 - date: '2026.12'
-  en: <a href="#ultrageo">UltraGeo</a> was accepted to AAAI 2027.
-  zh: <a href="#ultrageo">UltraGeo</a> 获 AAAI 2027 录用。
+  en: <a href="#ultrageo">UltraGeo</a> was accepted to <a href="https://aaai.org/conference/aaai/aaai-27/">AAAI 2027</a>.
+  zh: <a href="#ultrageo">UltraGeo</a> 获 <a href="https://aaai.org/conference/aaai/aaai-27/">AAAI 2027</a> 录用。
 - date: '2026.10'
   en: We released <a href="https://arxiv.org/abs/2610.17610">OpenDepth</a> and <a href="https://arxiv.org/abs/2610.20114">ACR-Net</a>
     on arXiv.
   zh: <a href="https://arxiv.org/abs/2610.17610">OpenDepth</a> 与 <a href="https://arxiv.org/abs/2610.20114">ACR-Net</a>
     已在 arXiv 公开。
 - date: '2026.07'
-  en: <a href="#opendepth">OpenDepth</a> was accepted to ACM Multimedia 2026.
-  zh: <a href="#opendepth">OpenDepth</a> 获 ACM Multimedia 2026 录用。
+  en: <a href="#opendepth">OpenDepth</a> was accepted to <a href="https://2026.acmmm.org/site/important-dates.html">ACM Multimedia 2026</a>.
+  zh: <a href="#opendepth">OpenDepth</a> 获 <a href="https://2026.acmmm.org/site/important-dates.html">ACM Multimedia 2026</a> 录用。
+- date: '2026.06'
+  en: <a href="#acr-net">ACR-Net</a> and <a href="#mamba-watermark">Phoneme-Aware Mamba Watermark</a> were accepted to <a href="https://interspeech2026.org/">Interspeech 2026</a>.
+  zh: <a href="#acr-net">ACR-Net</a> 和 <a href="#mamba-watermark">Phoneme-Aware Mamba Watermark</a> 获 <a href="https://interspeech2026.org/">Interspeech 2026</a> 录用。
+- date: '2026.01'
+  en: <a href="#dualmoe">DualMoE</a> was accepted to <a href="https://2026.ieeeicassp.org/event/paper-acceptance/">ICASSP 2026</a>.
+  zh: <a href="#dualmoe">DualMoE</a> 获 <a href="https://2026.ieeeicassp.org/event/paper-acceptance/">ICASSP 2026</a> 录用。
 publications:
 - id: ultrageo
   venue: AAAI 2027
@@ -141,26 +152,29 @@ publications:
   - label: PDF
     url: /files/DualMoE_Unified-Image-Deraining_ICASSP2026.pdf
 education:
-- name:
+- logo: /images/hku.png
+  name:
     en: The University of Hong Kong (HKU)
     zh: 香港大学（HKU）
   role:
-    en: Incoming MPhil student
-    zh: 哲学硕士（MPhil），即将入学
+    en: Incoming MPhil student, MIRoC Lab
+    zh: MIRoC 实验室哲学硕士（MPhil），即将入学
   date:
     en: Fall 2027
     zh: 2027 年秋季
-- name:
-    en: Beijing University of Posts and Telecommunications
-    zh: 北京邮电大学
+- logo: /images/bupt.jpg
+  name:
+    en: Beijing University of Posts and Telecommunications (BUPT)
+    zh: 北京邮电大学（BUPT）
   role:
     en: B.E. in Internet of Things Engineering
     zh: 物联网工程本科
   date:
     en: 2023.09 — Present
     zh: 2023.09 — 至今
-experience:
-- name:
+research:
+- logo: /images/hku.png
+  name:
     en: MIRoC Lab, University of Hong Kong
     zh: 香港大学 MIRoC 实验室
   role:
@@ -169,16 +183,13 @@ experience:
   date:
     en: 2026.06 — Present
     zh: 2026.06 — 至今
-- name:
-    en: Xiaomi
-    zh: 小米
-  role:
-    en: Autonomous driving intern in 3D perception and trajectory prediction
-    zh: 自动驾驶算法实习生，三维感知与轨迹预测
-  date:
-    en: 2026.03 — 2026.07
-    zh: 2026.03 — 2026.07
-- name:
+  advisors:
+  - name:
+      en: Prof. Zhongliang Jiang
+      zh: 蒋中亮教授
+    url: https://scholar.google.com/citations?user=X41OzcYAAAAJ
+- logo: /images/bupt.jpg
+  name:
     en: VRobotIT Lab, BUPT
     zh: 北京邮电大学 VRobotIT 实验室
   role:
@@ -187,6 +198,55 @@ experience:
   date:
     en: 2026.02 — Present
     zh: 2026.02 — 至今
+  advisors:
+  - name:
+      en: Prof. Anlong Ming
+      zh: 明安龙教授
+    url: https://scholar.google.com/citations?user=y5kFLCwAAAAJ
+- logo: /images/bupt.jpg
+  name:
+    en: STAIR Lab, BUPT
+    zh: 北京邮电大学 STAIR 实验室
+  role:
+    en: Research intern in large language model deployment
+    zh: 科研实习生，大语言模型部署
+  date:
+    en: 2025.03 — 2025.06
+    zh: 2025.03 — 2025.06
+  advisors:
+  - name:
+      en: Prof. Xi Zhang
+      zh: 张熙教授
+    url: https://scholar.google.com/citations?user=6sRtx0cAAAAJ
+internships:
+- logo: /images/xiaomi.webp
+  name:
+    en: Xiaomi
+    zh: 小米
+  role:
+    en: Autonomous driving intern in 3D perception and trajectory prediction
+    zh: 自动驾驶算法实习生，三维感知与轨迹预测
+  date:
+    en: 2026.03 — 2026.07
+    zh: 2026.03 — 2026.07
+  advisor_label:
+    en: Team lead
+    zh: 团队负责人
+  advisors:
+  - name:
+      en: Dr. Naiyan Wang
+      zh: 王乃岩博士
+    url: https://scholar.google.com/citations?user=yAWtq6QAAAAJ
+- logo: /images/unicom.webp
+  name:
+    en: China Unicom
+    zh: 中国联通
+  role:
+    en: Image algorithm intern
+    zh: 图像算法实习生
+  date:
+    en: 2025.06 — 2025.08
+    zh: 2025.06 — 2025.08
 awards:
 - year: '2026'
   name:

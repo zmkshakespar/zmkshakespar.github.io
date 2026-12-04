@@ -2,7 +2,7 @@
 
 [English homepage](https://zmkshakespar.github.io/) · [中文主页](https://zmkshakespar.github.io/zh/)
 
-The English and Chinese pages share a compact academic profile with news, selected publications, education, research experience, and honors. The layout takes inspiration from [Tianyi Yang’s homepage](https://young-tianyi.github.io/).
+The English and Chinese pages share a compact academic profile with news, selected publications, education, research internships, industry internships, and honors. The layout takes inspiration from [Tianyi Yang’s homepage](https://young-tianyi.github.io/).
 
 ## Updating content
 

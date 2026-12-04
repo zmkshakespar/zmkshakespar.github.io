@@ -20,7 +20,7 @@
   <link rel="icon" href="{{ '/images/favicon.svg' | relative_url }}?v=mz-blue-2" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" href="{{ '/images/apple-touch-icon.png' | relative_url }}">
   <link rel="manifest" href="{{ '/images/manifest.json' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}?v=scholar-1">
+  <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}?v=scholar-2">
 </head>
 <body>
   <a class="skip-link" href="#main">{{ ui.skip }}</a>
@@ -71,13 +71,30 @@
       {% endfor %}</div>
     </section>
 
-    {% assign record_groups = 'education,experience' | split: ',' %}
+    {% assign record_groups = 'education,research,internships' | split: ',' %}
     {% for group in record_groups %}
     <section id="{{ group }}">
-      <h2>{{ ui[group] }}</h2>
+      <h2{% if group == 'research' %} id="experience"{% endif %}>{{ ui[group] }}</h2>
       <ul class="records">{% for item in data[group] %}
         <li>
-          <div><strong>{{ item.name[lang] }}</strong><p>{{ item.role[lang] }}</p></div>
+          <img class="record-logo" src="{{ item.logo | relative_url }}" alt="" width="80" height="80" loading="lazy">
+          <div class="record-copy">
+            <strong>{{ item.name[lang] }}</strong>
+            <p>{{ item.role[lang] }}</p>
+            {% if item.advisors %}
+            <p class="record-advisors">
+              <span>{{ item.advisor_label[lang] | default: ui.advisor }}</span>
+              {% for advisor in item.advisors %}
+                {%- if advisor.url -%}
+                <a href="{{ advisor.url | escape }}" title="{{ advisor.name[lang] | escape }} · Google Scholar">{{ advisor.name[lang] }}</a>
+                {%- else -%}
+                {{ advisor.name[lang] }}
+                {%- endif -%}
+                {% unless forloop.last %}{% if lang == 'zh' %}、{% else %}, {% endif %}{% endunless %}
+              {% endfor %}
+            </p>
+            {% endif %}
+          </div>
           <span class="date">{{ item.date[lang] }}</span>
         </li>
       {% endfor %}</ul>
