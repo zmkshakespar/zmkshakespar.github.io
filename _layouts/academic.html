@@ -56,7 +56,7 @@
       <h2>{{ ui.publications }}</h2>
       <p class="byline-note">{{ ui.equal }}</p>
       <div class="papers">{% for paper in data.publications %}
-        <article class="paper{% if paper.id == 'ultrageo' %} featured{% endif %}" id="{{ paper.id }}">
+        <article class="paper{% if paper.featured %} featured{% endif %}" id="{{ paper.id }}">
           {% if paper.id == 'ultrageo' %}<span id="pi3x-modiff" aria-hidden="true"></span>{% endif %}
           <a class="thumbnail" href="{{ paper.image | relative_url }}" aria-label="{{ paper.alt[lang] | escape }}">
             <img src="{{ paper.image | relative_url }}" alt="{{ paper.alt[lang] | escape }}" loading="lazy">

@@ -70,6 +70,7 @@ news:
   zh: <a href="#dualmoe">DualMoE</a> 获 <a href="https://2026.ieeeicassp.org/event/paper-acceptance/">ICASSP 2026</a> 录用。
 publications:
 - id: ultrageo
+  featured: true
   venue: AAAI 2027
   title: 'UltraGeo: Expert-Routed Geometric Learning from Appearance-Diverse Patches for Sensorless Freehand 3-D
     Ultrasound Reconstruction'
@@ -83,14 +84,15 @@ publications:
       for 3D reconstruction.
     zh: 从手持超声图像估计探头运动，通过多专家模型与残差扩散校正轨迹，重建三维结构。
 - id: opendepth
+  featured: true
   venue: ACM Multimedia 2026
   title: 'OpenDepth: Repurposing Image Editing Priors for Robust Open-World Monocular Depth Estimation'
   authors: <strong>Mengke Zhang</strong>, Tianyi Yang, Xinzhuo Li, Anlong Ming
   primary_url: https://arxiv.org/abs/2610.17610
-  image: /images/pub_opendepth.png
+  image: /images/opendepth-qualitative.webp
   alt:
-    en: OpenDepth framework for robust monocular depth estimation
-    zh: OpenDepth 鲁棒单目深度估计框架
+    en: Figure 5. RGB inputs for six scenes and zero-shot depth maps from Lotus-D, FE2E, DepthAnything-AC, and OpenDepth.
+    zh: 图 5，六个场景的 RGB 输入，以及 Lotus-D、FE2E、DepthAnything-AC 和 OpenDepth 的零样本深度估计结果。
   summary:
     en: OpenDepth uses image-editing priors to estimate scene depth when lighting and weather change.
     zh: 利用图像编辑模型的先验，在光照和天气变化时从单张图像估计场景深度。
