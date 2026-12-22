@@ -20,6 +20,8 @@ ui:
     scholar: Google Scholar
     cv: CV
     news: News
+    projects: Projects
+    watch: Watch video
     publications: Selected Publications
     equal: '* Equal contribution'
     education: Education
@@ -41,6 +43,8 @@ ui:
     scholar: 谷歌学术
     cv: 英文简历
     news: 近况
+    projects: 项目
+    watch: 观看视频
     publications: 代表性论文
     equal: '* 共同一作'
     education: 教育背景
@@ -68,6 +72,17 @@ news:
 - date: '2026.01'
   en: <a href="#dualmoe">DualMoE</a> was accepted to <a href="https://2026.ieeeicassp.org/event/paper-acceptance/">ICASSP 2026</a>.
   zh: <a href="#dualmoe">DualMoE</a> 获 <a href="https://2026.ieeeicassp.org/event/paper-acceptance/">ICASSP 2026</a> 录用。
+projects:
+- id: sono3r
+  url: /SONO3R/
+  image: /SONO3R/thumbnail.webp
+  duration: '1:26'
+  title:
+    en: SONO3R · Tracker-free 3D Ultrasound Reconstruction
+    zh: SONO3R · 无外部追踪器的三维超声重建
+  summary:
+    en: A single forward pass jointly estimates the probe trajectory and a 3D Gaussian field from a calibrated freehand ultrasound sweep.
+    zh: 输入徒手扫查的超声序列和切面标定参数，一次前馈即可联合估计探头轨迹与三维高斯场。
 publications:
 - id: ultrageo
   featured: true

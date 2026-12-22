@@ -21,7 +21,7 @@
   <link rel="icon" href="{{ '/images/favicon.svg' | relative_url }}?v=mz-blue-2" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" href="{{ '/images/apple-touch-icon.png' | relative_url }}">
   <link rel="manifest" href="{{ '/images/manifest.json' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}?v=scholar-5">
+  <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}?v=projects-1">
 </head>
 <body>
   <a class="skip-link" href="#main">{{ ui.skip }}</a>
@@ -34,6 +34,7 @@
           <a href="mailto:{{ site.author.email }}">{{ ui.email }}</a>
           <a href="{{ site.author.googlescholar | escape }}">{{ ui.scholar }}</a>
           <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+          <a href="#projects">{{ ui.projects }}</a>
           <a href="{{ '/files/CV_ZHANG_Mengke.pdf' | relative_url }}">{{ ui.cv }}</a>
           {% if lang == 'zh' %}
           <a lang="en" hreflang="en" href="{{ '/' | relative_url }}">English</a>
@@ -51,6 +52,22 @@
         <li><span class="date">{{ item.date }}</span><span>{{ item[lang] }}</span></li>
       {% endfor %}</ul>
     </section>
+
+    {% if data.projects.size > 0 %}
+    <section id="projects">
+      <h2>{{ ui.projects }}</h2>
+      <div class="papers">{% for project in data.projects %}
+        <article class="paper project" id="{{ project.id }}">
+          <img class="project-cover" src="{{ project.image | relative_url }}" alt="" width="512" height="288" loading="lazy">
+          <div class="paper-copy">
+            <h3><a href="{{ project.url | relative_url }}{% if lang == 'zh' %}?lang=zh{% endif %}">{{ project.title[lang] | escape }}</a></h3>
+            <p class="abstract">{{ project.summary[lang] | escape }}</p>
+            <p class="watch"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path fill="currentColor" d="M2 1v10l9-5z"/></svg>{{ ui.watch }} <span>{{ project.duration }}</span></p>
+          </div>
+        </article>
+      {% endfor %}</div>
+    </section>
+    {% endif %}
 
     <section id="publications">
       <h2>{{ ui.publications }}</h2>

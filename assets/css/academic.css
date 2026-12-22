@@ -47,6 +47,16 @@ ul { margin: 0; padding: 0; list-style: none; }
 .authors, .venue, .paper-links { font-size: .875rem; }
 .venue { font-style: italic; }
 .paper-copy .abstract { margin-top: 4px; }
+#projects { scroll-margin-top: 1rem; }
+.project-cover { width: 100%; height: auto; border-radius: 5px; }
+.project h3 a::after { content: ""; position: absolute; inset: 0; }
+.project .watch {
+  display: flex; align-items: center; gap: 5px;
+  margin-top: 6px; color: var(--link); font-size: .875rem;
+}
+.watch span { color: var(--muted); margin-left: 3px; font-variant-numeric: tabular-nums; }
+.project:hover .watch { color: #9b4e08; }
+.project:focus-within { outline: 2px solid var(--link); outline-offset: 2px; }
 .records li { display: grid; grid-template-columns: 80px minmax(0, 1fr) auto; align-items: center; gap: 0 20px; padding: 10px 0; }
 .record-logo { display: block; width: 80px; height: 80px; object-fit: contain; }
 .records p { margin: 1px 0 0; }

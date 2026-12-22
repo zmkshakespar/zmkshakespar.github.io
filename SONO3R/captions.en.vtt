@@ -1,0 +1,85 @@
+WEBVTT
+
+1
+00:00:00.200 --> 00:00:04.335
+Can we reconstruct 3D ultrasound without a
+tracker or per-scan optimization?
+
+2
+00:00:05.220 --> 00:00:09.085
+One forward pass predicts both probe poses
+and 3D Gaussians.
+
+3
+00:00:10.190 --> 00:00:14.254
+In a photograph, each pixel defines a ray.
+The distance along it is unknown.
+
+4
+00:00:15.100 --> 00:00:19.803
+Ultrasound samples a slice. Move the probe,
+and you may see different tissue and echoes.
+
+5
+00:00:20.220 --> 00:00:24.170
+Calibration gives each pixel a lateral
+position and a depth, in millimeters.
+
+6
+00:00:25.190 --> 00:00:29.078
+Take a sixteen by sixteen grid. Where do
+these points lie in another frame?
+
+7
+00:00:30.100 --> 00:00:31.761
+Matching estimates in-plane motion.
+
+8
+00:00:31.761 --> 00:00:34.799
+The network adds 3D corrections, including
+out-of-plane motion.
+
+9
+00:00:35.100 --> 00:00:37.315
+A weighted rigid fit gives relative poses.
+
+10
+00:00:37.315 --> 00:00:39.794
+Synchronization recovers the probe
+trajectory.
+
+11
+00:00:40.120 --> 00:00:44.828
+A second branch uses reflection and
+attenuation to predict Gaussians on anchor
+slices.
+
+12
+00:00:45.200 --> 00:00:49.006
+The predicted poses bring these Gaussians
+into a common 3D space.
+
+13
+00:00:50.180 --> 00:00:53.425
+We render slices from the field and feed the
+residuals back.
+
+14
+00:00:53.425 --> 00:00:56.724
+Three rounds update poses and Gaussians in
+one forward pass.
+
+15
+00:00:57.730 --> 00:01:01.545
+In this forearm sweep, the region marked in
+red takes shape in three dimensions.
+
+16
+00:01:05.240 --> 00:01:08.325
+Here are four reconstructions from different
+sweep patterns.
+
+17
+00:01:15.220 --> 00:01:18.973
+One sweep. A probe trajectory and a 3D
+Gaussian field.
