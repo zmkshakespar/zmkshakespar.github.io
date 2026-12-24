@@ -8,7 +8,7 @@ baseurl                  : ""
 repository               : "zmkshakespar/zmkshakespar.github.io"
 
 author:
-  avatar           : "profile-anime-refined.webp"
+  avatar           : "profile.png"
   name             : "Mengke Zhang"
   pronouns         :
   bio              : "Undergraduate researcher interested in 3D vision and embodied intelligence."
